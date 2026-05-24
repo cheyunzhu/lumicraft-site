@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Nosotros",
+    "news": "Noticias",
+    "contact": "Contacto",
+    "getQuote": "Cotizar"
+  },
+  "hero": {
+    "badge": "Linhai, Zhejiang · Desde 2008",
+    "title": "Fabricante Premium de",
+    "titleHighlight": "Iluminación Festiva",
+    "subtitle": "De luces navideñas a focos solares de jardín — fabricamos más de 50 líneas de productos para minoristas e importadores en todo el mundo. OEM y ODM disponibles.",
+    "cta": "Ver Productos",
+    "ctaSecondary": "Contáctenos",
+    "stat1Value": "15+",
+    "stat1Label": "Años de experiencia",
+    "stat2Value": "50+",
+    "stat2Label": "Líneas de productos",
+    "stat3Value": "80+",
+    "stat3Label": "Países atendidos"
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "subtitle": "Soluciones completas de iluminación festiva para cada ocasión",
+    "all": "Todos",
+    "learnMore": "Ver Detalle",
+    "inquire": "Cotizar Ahora",
+    "featured": "Destacado",
+    "specs": "Especificaciones",
+    "features": "Características",
+    "relatedProducts": "Productos Relacionados",
+    "categories": {
+      "christmas": "Luces Navideñas",
+      "string": "Luces Decorativas",
+      "solar": "Luces Solares",
+      "rope": "Luces de Tubo y Neón",
+      "curtain": "Luces de Cascada",
+      "outdoor": "Decoración Exterior"
+    }
+  },
+  "about": {
+    "title": "Sobre LumiCraft",
+    "subtitle": "Su socio de confianza en iluminación festiva desde el corazón del hub manufacturero de China",
+    "story": "Fundada en 2008, LumiCraft es un fabricante profesional de iluminación festiva con sede en Linhai, Taizhou, Zhejiang — la principal región manufacturera de China. Nos especializamos en luces navideñas, guirnaldas decorativas, luces solares para exteriores y una amplia gama de productos de iluminación de temporada.",
+    "mission": "Nuestra Misión",
+    "missionText": "Llevar alegría y calidez a los hogares de todo el mundo a través de productos de iluminación de calidad, entregados con fiabilidad y a precios competitivos.",
+    "stat1Value": "15+",
+    "stat1Label": "Años en el negocio",
+    "stat2Value": "200+",
+    "stat2Label": "Trabajadores especializados",
+    "stat3Value": "30,000㎡",
+    "stat3Label": "Área de planta",
+    "stat4Value": "98%",
+    "stat4Label": "Tasa de entrega puntual",
+    "certifications": "Certificaciones",
+    "certsText": "Certificados CE, RoHS, UL, FCC. Todos los productos cumplen con los estándares internacionales de seguridad para Norteamérica, Europa y más allá.",
+    "whyUs": "¿Por qué elegirnos?",
+    "why1Title": "Directo de Fábrica",
+    "why1Text": "Sin intermediarios. Precios directos del fabricante al importador.",
+    "why2Title": "OEM y ODM",
+    "why2Text": "Embalaje personalizado, marca privada y servicios de diseño disponibles.",
+    "why3Title": "Muestras Rápidas",
+    "why3Text": "Muestras entregadas en 7 días hábiles.",
+    "why4Title": "Envío Global",
+    "why4Text": "Flete marítimo y aéreo regular a más de 80 países."
+  },
+  "news": {
+    "title": "Noticias y Novedades",
+    "subtitle": "Tendencias del sector, lanzamientos de productos y noticias de la empresa",
+    "readMore": "Leer Más",
+    "categories": {
+      "industry": "Noticias del sector",
+      "product": "Nuevo producto",
+      "company": "Noticias corporativas",
+      "tips": "Consejos de compra"
+    }
+  },
+  "contact": {
+    "title": "Contáctenos",
+    "subtitle": "¿Listo para hacer un pedido o necesita una cotización personalizada? Respondemos en 24 horas.",
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "company": "Nombre de la empresa",
+      "phone": "Teléfono / WhatsApp",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "sending": "Enviando...",
+      "successTitle": "¡Mensaje enviado!",
+      "successText": "Gracias por su consulta. Le responderemos en 24 horas.",
+      "errorTitle": "Error al enviar",
+      "errorText": "Algo salió mal. Por favor intente de nuevo o escríbanos directamente.",
+      "namePlaceholder": "Juan García",
+      "emailPlaceholder": "juan@empresa.com",
+      "companyPlaceholder": "Su Empresa S.A.",
+      "phonePlaceholder": "+34 600 000 000",
+      "subjectPlaceholder": "Consulta de producto / Solicitud de cotización",
+      "messagePlaceholder": "Describa sus requerimientos, cantidades y necesidades de personalización..."
+    },
+    "info": {
+      "addressTitle": "Dirección de Fábrica",
+      "address": "Zona Industrial, Linhai, Taizhou, Zhejiang, China 317000",
+      "emailTitle": "Correo electrónico",
+      "email": "sales@lumicraftlights.com",
+      "phoneTitle": "Teléfono / WhatsApp",
+      "phone": "+86 576 8XXX XXXX",
+      "hoursTitle": "Horario de atención",
+      "hours": "Lun – Vie: 8:00 – 18:00 (CST)"
+    }
+  },
+  "footer": {
+    "description": "Fabricante profesional de iluminación festiva de Linhai, Zhejiang, China. Servicios OEM y ODM disponibles.",
+    "quickLinks": "Enlaces rápidos",
+    "support": "Soporte",
+    "followUs": "Síguenos",
+    "faq": "Preguntas frecuentes",
+    "shipping": "Info de envíos",
+    "oemOdm": "OEM / ODM",
+    "certifications": "Certificaciones",
+    "copyright": "© 2024 LumiCraft International. Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio"
+  }
+}

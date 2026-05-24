@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "news": "News",
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+  "hero": {
+    "badge": "Linhai, Zhejiang · Since 2008",
+    "title": "Premium Holiday",
+    "titleHighlight": "Lighting Manufacturer",
+    "subtitle": "From Christmas string lights to solar lawn lights — we craft 50+ product lines for retailers and importers worldwide. OEM & ODM welcome.",
+    "cta": "Explore Products",
+    "ctaSecondary": "Contact Us",
+    "stat1Value": "15+",
+    "stat1Label": "Years Experience",
+    "stat2Value": "50+",
+    "stat2Label": "Product Lines",
+    "stat3Value": "80+",
+    "stat3Label": "Countries Served"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Comprehensive holiday lighting solutions for every occasion",
+    "all": "All",
+    "learnMore": "Learn More",
+    "inquire": "Inquire Now",
+    "featured": "Featured",
+    "specs": "Specifications",
+    "features": "Key Features",
+    "relatedProducts": "Related Products",
+    "categories": {
+      "christmas": "Christmas Lights",
+      "string": "String & Fairy Lights",
+      "solar": "Solar Lights",
+      "rope": "Rope & Neon Lights",
+      "curtain": "Curtain Lights",
+      "outdoor": "Outdoor Decor"
+    }
+  },
+  "about": {
+    "title": "About LumiCraft",
+    "subtitle": "Your trusted holiday lighting partner from the heart of China's manufacturing hub",
+    "story": "Founded in 2008, LumiCraft is a professional holiday lighting manufacturer based in Linhai, Taizhou, Zhejiang — China's premier manufacturing region. We specialize in Christmas lights, decorative string lights, solar-powered outdoor lights, and a wide range of seasonal lighting products.",
+    "mission": "Our Mission",
+    "missionText": "To bring joy and warmth to homes worldwide through quality lighting products, delivered with reliability and at competitive prices.",
+    "stat1Value": "15+",
+    "stat1Label": "Years in Business",
+    "stat2Value": "200+",
+    "stat2Label": "Skilled Workers",
+    "stat3Value": "30,000㎡",
+    "stat3Label": "Factory Floor Area",
+    "stat4Value": "98%",
+    "stat4Label": "On-time Delivery Rate",
+    "certifications": "Certifications",
+    "certsText": "CE, RoHS, UL, FCC certified. All products comply with international safety standards for North America, Europe, and beyond.",
+    "whyUs": "Why Choose Us",
+    "why1Title": "Factory Direct",
+    "why1Text": "No middlemen. Direct pricing from manufacturer to importer.",
+    "why2Title": "OEM & ODM",
+    "why2Text": "Custom packaging, private label, and design services available.",
+    "why3Title": "Fast Sampling",
+    "why3Text": "Samples delivered within 7 business days.",
+    "why4Title": "Global Shipping",
+    "why4Text": "Regular sea and air freight to 80+ countries worldwide."
+  },
+  "news": {
+    "title": "News & Updates",
+    "subtitle": "Industry insights, product launches, and company news",
+    "readMore": "Read More",
+    "categories": {
+      "industry": "Industry News",
+      "product": "Product Launch",
+      "company": "Company News",
+      "tips": "Buying Tips"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Ready to place an order or need a custom quote? We respond within 24 hours.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "company": "Company Name",
+      "phone": "Phone / WhatsApp",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "successTitle": "Message Sent!",
+      "successText": "Thank you for your inquiry. We'll get back to you within 24 hours.",
+      "errorTitle": "Send Failed",
+      "errorText": "Something went wrong. Please try again or email us directly.",
+      "namePlaceholder": "John Smith",
+      "emailPlaceholder": "john@company.com",
+      "companyPlaceholder": "Your Company Ltd.",
+      "phonePlaceholder": "+1 555 000 0000",
+      "subjectPlaceholder": "Product inquiry / Quote request",
+      "messagePlaceholder": "Please describe your requirements, quantities, and any customization needs..."
+    },
+    "info": {
+      "addressTitle": "Factory Address",
+      "address": "Industrial Zone, Linhai, Taizhou, Zhejiang, China 317000",
+      "emailTitle": "Email",
+      "email": "sales@lumicraftlights.com",
+      "phoneTitle": "Phone / WhatsApp",
+      "phone": "+86 576 8XXX XXXX",
+      "hoursTitle": "Business Hours",
+      "hours": "Mon – Fri: 8:00 AM – 6:00 PM (CST)"
+    }
+  },
+  "footer": {
+    "description": "Professional holiday lighting manufacturer from Linhai, Zhejiang, China. OEM & ODM services welcome.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "followUs": "Follow Us",
+    "faq": "FAQ",
+    "shipping": "Shipping Info",
+    "oemOdm": "OEM / ODM",
+    "certifications": "Certifications",
+    "copyright": "© 2024 LumiCraft International. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
